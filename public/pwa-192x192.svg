@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192">
+  <rect width="192" height="192" rx="32" fill="#1a2d6e"/>
+  <rect x="16" y="16" width="160" height="160" rx="24" fill="#0d1635"/>
+  <text x="96" y="85" font-size="42" font-family="Arial" font-weight="bold" fill="#3b82f6" text-anchor="middle">ATC</text>
+  <text x="96" y="118" font-size="18" font-family="Arial" fill="white" text-anchor="middle">VOICE</text>
+  <text x="96" y="142" font-size="18" font-family="Arial" fill="white" text-anchor="middle">PRACTICE</text>
+</svg>
